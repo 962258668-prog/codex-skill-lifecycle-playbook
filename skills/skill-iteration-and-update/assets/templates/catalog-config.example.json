@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "id": "user",
+      "label": "本机安装",
+      "root": "<local-skills-root>"
+    }
+  ],
+  "managed_skill_paths": [],
+  "repository_roots": [],
+  "log_root": "<local-iteration-log-root>",
+  "output_markdown": "<path-to-local-current-skills-index.md>",
+  "output_json": "<path-to-local-inventory.json>",
+  "journal_bindings": {
+    "ai-correction-journal": "<local-correction-journal-root>"
+  }
+}
